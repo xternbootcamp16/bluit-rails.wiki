@@ -66,11 +66,14 @@ First we'll add [Bootstrap](http://getbootstrap.com/). Created by Mark Otto ([@m
 
 [pry-rails](https://github.com/rweng/pry-rails) replaces the standard Rails console with [Pry](http://pryrepl.org/), an excellent alternative to the IRB shell We don't have to change the way we use the console. We just get some nice features for free, including a great mechanism for debugging.
 
+[pry-byebug](https://github.com/deivid-rodriguez/pry-byebug) works in conjuction with Byebug (included by default) to give us step-by-step debugging with Pry.
+
 _Gemfile_
 ```ruby
 gem 'bootstrap-sass'
 gem 'rails_12factor', group: :production
 gem 'pry-rails', group: [:development, :test]
+gem 'pry-byebug', group: [:development, :test]
 ```
 
 Let's run Bundler to get these gems installed.
