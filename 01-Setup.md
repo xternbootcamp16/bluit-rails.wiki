@@ -60,7 +60,7 @@ $ git commit -m "Create empty Rails project."
 
 Now that we've committed our basic, empty project, let's add a few gems that will make our lives easier.
 
-First we'll add [Bootstrap](http://getbootstrap.com/). Created by Mark Otto ([@mdo](https://twitter.com/mdo)) and Jacob Thornton [@fat](https://twitter.com/fat) when they worked at Twitter, and now maintained independently of Twitter, Bootstrap is a front-end (HTML, CSS, JS) framework that makes it easier for developers to put together a decent, responsive UI. It makes some really common things much easier. From a certain point of view, it's a bit like scaffolding is for Rails. Serious designers typically prefer not to use it, just as serious Rails developers prefer not to use scaffolding. As this is a Rails development course, and not a web design or front-end development course, we'll use Bootstrap.
+First we'll add [Bootstrap](http://getbootstrap.com/). Created by Mark Otto ([@mdo](https://twitter.com/mdo)) and Jacob Thornton [@fat](https://twitter.com/fat) when they worked at Twitter, and now maintained independently of Twitter, Bootstrap is a front-end (HTML, CSS, JS) framework that makes it easier for developers to put together a decent, responsive UI. It makes some really common things much easier. From a certain point of view, it's a bit like scaffolding is for Rails. Serious designers typically prefer not to use it, just as serious Rails developers prefer not to use scaffolding. As this is not a web design course, we'll use Bootstrap.
 
 [Rails 12factor](https://github.com/heroku/rails_12factor) makes is easier to run our app on Heroku.
 
