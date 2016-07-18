@@ -432,4 +432,4 @@ Let's also add a `class` to the list containing the posts. We'll ultimately want
 <ul class="posts">
 ```
 
-<!-- ### [[Next: Layout|03 Layout]] -->
+### [[Next: Layout|03 Layout]]

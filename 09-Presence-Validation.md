@@ -35,4 +35,4 @@ $ git add .
 $ git commit -m "Validate presence of post#title."
 ```
 
-### [[Next: Text Posts|10 Text Posts]]
+<!-- ### [[Next: Text Posts|10 Text Posts]] -->
