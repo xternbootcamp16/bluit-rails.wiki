@@ -1,14 +1,20 @@
 ```shell
-$ rails new bluit -d postgresql
+$ rails _4.2.7_ new bluit -d postgresql
 $ cd bluit
 $ atom Gemfile
+```
+
+If you get an error that you don't have Rails 4.2.7, run:
+
+```shell
+$ gem install rails -v 4.2.7
 ```
 
 Add ruby to the `Gemfile` and check the Rails version.
 
 ```ruby
-ruby '2.2.3'
-gem 'rails', '4.2.4'
+ruby '2.3.1'
+gem 'rails', '4.2.7'
 ```
 
 ```shell
@@ -19,7 +25,7 @@ $ atom .ruby-version
 Add version number to file
 
 ```
-2.2.3
+2.3.1
 ```
 
 You need to re-navigate to the current directory in order for RVM to use the Ruby specified in `.ruby-version`.

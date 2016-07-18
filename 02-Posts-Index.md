@@ -230,24 +230,24 @@ Let's give it a shot. First, open a Rails console.
 ```shell
 $ bin/rails console
 Loading development environment (Rails 4.1.6)
-2.2.3 :001 >
+2.3.1 :001 >
 ```
 
 Let's instantiate a new, empty `Post` object. If all is well, we'll see that the new object contains all of the expected properties with _nil_ values.
 
 ```shell
-2.2.3 :001 > post = Post.new
+2.3.1 :001 > post = Post.new
  => #<Post id: nil, title: nil, link: nil, body: nil, created_at: nil, updated_at: nil>
 ```
 
 Let's give our post values for `title`, `link`, and `body`.
 
 ```shell
-2.2.3 :002 > post.title = "TIL there's an immersive coding experience in Indy."
+2.3.1 :002 > post.title = "TIL there's an immersive coding experience in Indy."
  => "TIL there's an immersive coding experience in Indy."
-2.2.3 :003 > post.link = 'https://elevenfifty.com/'
+2.3.1 :003 > post.link = 'https://elevenfifty.com/'
  => "https://elevenfifty.com/"
-2.2.3 :004 > post.body = 'You should totally check this out. They have a T. rex skull.'
+2.3.1 :004 > post.body = 'You should totally check this out. They have a T. rex skull.'
  => "You should totally check this out. They have a T. rex skull."
 ```
 
@@ -256,14 +256,14 @@ As always, the return value of each Ruby statement should appear after you hit _
 Let's have a look at our post in its current state. We should see that the value for `title`, `link`, and `body` are no longer _nil_.
 
 ```shell
-2.2.3 :005 > post
+2.3.1 :005 > post
  => #<Post id: nil, title: "TIL there's an immersive coding experience in Indy...", link: "https://elevenfifty.com/", body: "You should totally check this out. They have a T. ...", created_at: nil, updated_at: nil>
 ```
 
 Now let's save it!
 
 ```shell
-2.2.3 :007 > post.save
+2.3.1 :007 > post.save
    (0.2ms)  BEGIN
   SQL (1.6ms)  INSERT INTO "posts" ("body", "created_at", "link", "title", "updated_at") VALUES ($1, $2, $3, $4, $5) RETURNING "id"  [["body", "You should totally check this out. They have a T. rex skull."], ["created_at", "2014-10-29 18:40:38.373217"], ["link", "https://elevenfifty.com/"], ["title", "TIL there's an immersive coding experience in Indy."], ["updated_at", "2014-10-29 18:40:38.373217"]]
    (1.1ms)  COMMIT
@@ -273,14 +273,14 @@ Now let's save it!
 A successful call to `save` will return _true_. Let's check out our post again.
 
 ```shell
-2.2.3 :008 > post
+2.3.1 :008 > post
  => #<Post id: 1, title: "TIL there's an immersive coding experience in Indy...", link: "https://elevenfifty.com/", body: "You should totally check this out. They have a T. ...", created_at: "2014-10-29 18:40:38", updated_at: "2014-10-29 18:40:38">
 ```
 
 And if we retrieve _all_ posts, we'll see that record as well.
 
 ```shell
-2.2.3 :009 > Post.all
+2.3.1 :009 > Post.all
   Post Load (0.4ms)  SELECT "posts".* FROM "posts"
  => #<ActiveRecord::Relation [#<Post id: 1, title: "TIL there's an immersive coding experience in Indy...", link: "https://elevenfifty.com/", body: "You should totally check this out. They have a T. ...", created_at: "2014-10-29 18:40:38", updated_at: "2014-10-29 18:40:38">]>
 ```
@@ -322,7 +322,7 @@ Ultimately, posts will be links _or_ text posts. So we'll let them submit values
 Remember that you can create posts with a one-liner:
 
 ```shell
-2.2.3 :010 > Post.create title: "It's Google!", link: 'http://google.com'
+2.3.1 :010 > Post.create title: "It's Google!", link: 'http://google.com'
 ```
 
 `Post.create` even saves the record to the database.

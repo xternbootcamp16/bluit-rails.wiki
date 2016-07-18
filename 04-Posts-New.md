@@ -160,7 +160,7 @@ We knew that a post has an attribute called _title_. What if we pass an arbitrar
 ```shell
 [3] pry(#<#<Class:0x007febbe3862b8>>)> f.text_field :superpower
 NoMethodError: undefined method `superpower' for #<Post:0x007febbac2f788>
-from /Users/dstrus/.rvm/gems/ruby-2.2.3/gems/activemodel-4.1.6/lib/active_model/attribute_methods.rb:435:in `method_missing'
+from /Users/dstrus/.rvm/gems/ruby-2.3.1/gems/activemodel-4.1.6/lib/active_model/attribute_methods.rb:435:in `method_missing'
 ```
 
 It explodes, just as we'd hope. So now we know that `text_field` isn't just taking that symbol and dropping it in as a string, without any further thought. It is, in fact, sending that symbol as a _message_ to our `@post` object.
@@ -177,7 +177,7 @@ If, on the other hand, we call `@post.superpower`, we get an error identical to 
 ```shell
 [6] pry(#<#<Class:0x007febbe3862b8>>)> @post.superpower
 NoMethodError: undefined method `superpower' for #<Post:0x007febbac2f788>
-from /Users/dstrus/.rvm/gems/ruby-2.2.3/gems/activemodel-4.1.6/lib/active_model/attribute_methods.rb:435:in `method_missing'
+from /Users/dstrus/.rvm/gems/ruby-2.3.1/gems/activemodel-4.1.6/lib/active_model/attribute_methods.rb:435:in `method_missing'
 ```
 
 So there's clearly more going on in `text_field` than meets the eye.
@@ -204,7 +204,7 @@ Notice that `field_helpers` is a _class_ attribute. That means that calling it o
 ```shell
 [12] pry(#<#<Class:0x007febbe3862b8>>)> @post.field_helpers
 NoMethodError: undefined method `field_helpers' for #<Post:0x007febbac2f788>
-from /Users/dstrus/.rvm/gems/ruby-2.2.3/gems/activemodel-4.1.6/lib/active_model/attribute_methods.rb:435:in `method_missing'
+from /Users/dstrus/.rvm/gems/ruby-2.3.1/gems/activemodel-4.1.6/lib/active_model/attribute_methods.rb:435:in `method_missing'
 ```
 
 In fact, we need to call it on the `FormBuilder` class itself.
@@ -364,7 +364,7 @@ In fact, that hash looks an awful lot like the sort of hash we would pass to set
 ```shell
 [5] pry(#<PostsController>)> Post.new params['post']
 ActiveModel::ForbiddenAttributesError: ActiveModel::ForbiddenAttributesError
-from /Users/dstrus/.rvm/gems/ruby-2.2.3/gems/activemodel-4.1.6/lib/active_model/forbidden_attributes_protection.rb:21:in `sanitize_for_mass_assignment'
+from /Users/dstrus/.rvm/gems/ruby-2.3.1/gems/activemodel-4.1.6/lib/active_model/forbidden_attributes_protection.rb:21:in `sanitize_for_mass_assignment'
 ```
 
 FAIL.
